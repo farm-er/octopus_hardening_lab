@@ -1,0 +1,13 @@
+NAME                    AUTOMOUNT
+adservice               false
+cartservice             false
+checkoutservice         false
+currencyservice         false
+default                 false
+emailservice            false
+frontend                false
+loadgenerator           false
+paymentservice          false
+productcatalogservice   false
+recommendationservice   false
+shippingservice         false

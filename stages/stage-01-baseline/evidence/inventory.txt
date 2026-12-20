@@ -1,0 +1,41 @@
+NAME                                    READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                                                                                           SELECTOR
+deployment.apps/adservice               1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/adservice:v0.10.7               app=adservice
+deployment.apps/cartservice             1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/cartservice:v0.10.7             app=cartservice
+deployment.apps/checkoutservice         1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice:v0.10.7         app=checkoutservice
+deployment.apps/currencyservice         1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/currencyservice:v0.10.7         app=currencyservice
+deployment.apps/emailservice            1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice:v0.10.7            app=emailservice
+deployment.apps/frontend                1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend:v0.10.7                app=frontend
+deployment.apps/loadgenerator           1/1     1            1           18m   main         us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/loadgenerator:v0.10.7           app=loadgenerator
+deployment.apps/paymentservice          1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice:v0.10.7          app=paymentservice
+deployment.apps/productcatalogservice   1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7   app=productcatalogservice
+deployment.apps/recommendationservice   1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/recommendationservice:v0.10.7   app=recommendationservice
+deployment.apps/redis-cart              1/1     1            1           18m   redis        redis:alpine                                                                                     app=redis-cart
+deployment.apps/shippingservice         1/1     1            1           18m   server       us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/shippingservice:v0.10.7         app=shippingservice
+
+NAME                            TYPE           CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE   SELECTOR
+service/adservice               ClusterIP      10.108.12.140    <none>        9555/TCP       18m   app=adservice
+service/cartservice             ClusterIP      10.100.129.203   <none>        7070/TCP       18m   app=cartservice
+service/checkoutservice         ClusterIP      10.101.183.232   <none>        5050/TCP       18m   app=checkoutservice
+service/currencyservice         ClusterIP      10.104.122.255   <none>        7000/TCP       18m   app=currencyservice
+service/emailservice            ClusterIP      10.99.196.86     <none>        5000/TCP       18m   app=emailservice
+service/frontend                ClusterIP      10.97.151.55     <none>        80/TCP         18m   app=frontend
+service/frontend-external       LoadBalancer   10.107.244.109   <pending>     80:31677/TCP   18m   app=frontend
+service/paymentservice          ClusterIP      10.110.159.134   <none>        50051/TCP      18m   app=paymentservice
+service/productcatalogservice   ClusterIP      10.109.191.166   <none>        3550/TCP       18m   app=productcatalogservice
+service/recommendationservice   ClusterIP      10.107.63.252    <none>        8080/TCP       18m   app=recommendationservice
+service/redis-cart              ClusterIP      10.103.84.137    <none>        6379/TCP       18m   app=redis-cart
+service/shippingservice         ClusterIP      10.100.142.111   <none>        50051/TCP      18m   app=shippingservice
+
+NAME                                   AGE
+serviceaccount/adservice               18m
+serviceaccount/cartservice             18m
+serviceaccount/checkoutservice         18m
+serviceaccount/currencyservice         18m
+serviceaccount/default                 18m
+serviceaccount/emailservice            18m
+serviceaccount/frontend                18m
+serviceaccount/loadgenerator           18m
+serviceaccount/paymentservice          18m
+serviceaccount/productcatalogservice   18m
+serviceaccount/recommendationservice   18m
+serviceaccount/shippingservice         18m

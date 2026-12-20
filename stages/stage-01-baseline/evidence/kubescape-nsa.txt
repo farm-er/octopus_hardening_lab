@@ -1,0 +1,62 @@
+
+──────────────────────────────────────────────────
+
+Framework scanned: NSA
+
+╭─────────────────┬────╮
+│        Controls │ 26 │
+│          Passed │ 15 │
+│          Failed │ 6  │
+│ Action Required │ 5  │
+╰─────────────────┴────╯
+
+Failed resources by severity:
+
+╭──────────┬────╮
+│ Critical │ 0  │
+│     High │ 0  │
+│   Medium │ 41 │
+│      Low │ 0  │
+╰──────────┴────╯
+
+Run with '--verbose'/'-v' to see control failures for each resource.
+
+╭──────────┬────────────────────────────────────────────────────┬──────────────────┬───────────────┬────────────────────╮
+│ Severity │ Control name                                       │ Failed resources │ All Resources │ Compliance score   │
+├──────────┼────────────────────────────────────────────────────┼──────────────────┼───────────────┼────────────────────┤
+│ Critical │ Disable anonymous access to Kubelet service        │         0        │       0       │ Action Required ** │
+│ Critical │ Enforce Kubelet client TLS authentication          │         0        │       0       │ Action Required ** │
+│  Medium  │ Prevent containers from allowing command execution │         2        │       17      │         88%        │
+│  Medium  │ Ingress and Egress blocked                         │        12        │       12      │         0%         │
+│  Medium  │ Automatic mapping of service account               │        12        │       24      │         50%        │
+│  Medium  │ Administrative Roles                               │         2        │       17      │         88%        │
+│  Medium  │ Cluster internal networking                        │         1        │       1       │         0%         │
+│  Medium  │ Linux hardening                                    │        12        │       12      │         0%         │
+│  Medium  │ Secret/etcd encryption enabled                     │         0        │       0       │  Action Required * │
+│  Medium  │ Audit logs enabled                                 │         0        │       0       │  Action Required * │
+│    Low   │ PSP enabled                                        │         0        │       0       │  Action Required * │
+├──────────┼────────────────────────────────────────────────────┼──────────────────┼───────────────┼────────────────────┤
+│          │                  Resource Summary                  │        15        │       43      │       66.40%       │
+╰──────────┴────────────────────────────────────────────────────┴──────────────────┴───────────────┴────────────────────╯
+
+🚨 * failed to get cloud provider, cluster: kubernetes-admin-octopus
+🚨 ** missing: hostdata.kubescape.cloud/v1beta0/KubeletInfo
+
+────────────────────────────────────────────────────────────────────────────────
+Scan Coverage Warning
+────────────────────────────────────────────────────────────────────────────────
+
+Scan coverage score: 83% (24/26 controls evaluated)
+
+The following resource types could not be collected:
+  • container.googleapis.com/v1/ClusterDescribe: failed to get cloud provider, cluster: kubernetes-admin-octopus
+  • eks.amazonaws.com/v1/ClusterDescribe: failed to get cloud provider, cluster: kubernetes-admin-octopus
+  • hostdata.kubescape.cloud/v1beta0/KubeletInfo: This control is scanned exclusively by the Kubescape operator, not the Kubescape CLI. Install the Kubescape operator:
+     https://kubescape.io/docs/install-operator/.
+  • management.azure.com/v1/ClusterDescribe: failed to get cloud provider, cluster: kubernetes-admin-octopus
+
+The following controls were NOT evaluated:
+  • C-0069 (missing: hostdata.kubescape.cloud/v1beta0/KubeletInfo)
+  • C-0070 (missing: hostdata.kubescape.cloud/v1beta0/KubeletInfo)
+
+To fix this, ensure the scanning identity has list/get permissions on the missing resource types.

@@ -1,0 +1,3 @@
+Warning: existing pods in namespace "shop" violate the new PodSecurity enforce level "restricted:latest"
+namespace/shop labeled (server dry run)
+Warning: adservice-64956dfcbf-474j8 (and 11 other pods): seccompProfile

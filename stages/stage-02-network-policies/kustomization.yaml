@@ -1,0 +1,8 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../stage-01-baseline
+  - 00-default-deny.yaml
+  - 01-allow-dns.yaml
+  - 02-allow-egress-in-namespace.yaml
+  - 03-allow-ingress.yaml

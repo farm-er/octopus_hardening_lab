@@ -1,0 +1,3 @@
+control-plane  anonymous=False  clientCA=/etc/kubernetes/pki/ca.crt
+worker-1  anonymous=False  clientCA=/etc/kubernetes/pki/ca.crt
+worker-2  anonymous=False  clientCA=/etc/kubernetes/pki/ca.crt

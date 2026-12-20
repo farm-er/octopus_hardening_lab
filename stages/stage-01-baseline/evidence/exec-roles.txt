@@ -1,0 +1,3 @@
+admin
+edit
+system:aggregate-to-edit

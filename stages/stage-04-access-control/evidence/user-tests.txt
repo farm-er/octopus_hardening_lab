@@ -1,0 +1,62 @@
+== whoami
+ATTRIBUTE                                           VALUE
+Username                                            oussama
+Groups                                              [shop-operators system:authenticated]
+Extra: authentication.kubernetes.io/credential-id   [X509SHA256=1a66bfe6b64a41fecd03f0e420610934a8165b554eea96e9b1df29abead0a14d]
+== can-i list
+Resources                                       Non-Resource URLs   Resource Names   Verbs
+pods/portforward                                []                  []               [create]
+selfsubjectreviews.authentication.k8s.io        []                  []               [create]
+selfsubjectaccessreviews.authorization.k8s.io   []                  []               [create]
+selfsubjectrulesreviews.authorization.k8s.io    []                  []               [create]
+deployments.apps                                []                  []               [get list watch patch update]
+configmaps                                      []                  []               [get list watch]
+endpoints                                       []                  []               [get list watch]
+events                                          []                  []               [get list watch]
+pods/log                                        []                  []               [get list watch]
+pods                                            []                  []               [get list watch]
+serviceaccounts                                 []                  []               [get list watch]
+services                                        []                  []               [get list watch]
+replicasets.apps                                []                  []               [get list watch]
+networkpolicies.networking.k8s.io               []                  []               [get list watch]
+                                                [/api/*]            []               [get]
+                                                [/api]              []               [get]
+                                                [/apis/*]           []               [get]
+                                                [/apis]             []               [get]
+                                                [/healthz]          []               [get]
+                                                [/healthz]          []               [get]
+                                                [/livez]            []               [get]
+                                                [/livez]            []               [get]
+                                                [/openapi/*]        []               [get]
+                                                [/openapi]          []               [get]
+                                                [/readyz]           []               [get]
+                                                [/readyz]           []               [get]
+                                                [/version/]         []               [get]
+                                                [/version/]         []               [get]
+                                                [/version]          []               [get]
+                                                [/version]          []               [get]
+deployments.apps/scale                          []                  []               [patch update]
+== get pods (allow)
+NAME                                     READY   STATUS    RESTARTS   AGE
+adservice-685fb95b8b-bljwr               1/1     Running   0          2m24s
+cartservice-646bf5cc97-vv29z             1/1     Running   0          2m24s
+checkoutservice-6bf8d66f4-9szqs          1/1     Running   0          2m24s
+currencyservice-6947bbb45d-gvsc4         1/1     Running   0          2m24s
+emailservice-55d7b87696-fjrpk            1/1     Running   0          2m24s
+frontend-55b894c5b6-kdqrp                1/1     Running   0          2m24s
+loadgenerator-5965db5844-wdxqb           1/1     Running   0          2m24s
+paymentservice-66b5d7b764-pqmvh          1/1     Running   0          2m24s
+productcatalogservice-67759fccf8-h842f   1/1     Running   0          2m24s
+recommendationservice-6b8c5fcf8d-qgfl6   1/1     Running   0          2m24s
+redis-cart-6d4cb9db4-89545               1/1     Running   0          2m23s
+shippingservice-cb84d657d-55bvr          1/1     Running   0          2m23s
+== secrets (deny)
+Error from server (Forbidden): secrets is forbidden: User "oussama" cannot list resource "secrets" in API group "" in the namespace "shop"
+== exec (deny)
+error: unable to upgrade connection: pods "redis-cart-6d4cb9db4-89545" is forbidden: User "oussama" cannot create resource "pods/exec" in API group "" in the namespace "shop"
+== delete (deny)
+Error from server (Forbidden): deployments.apps "frontend" is forbidden: User "oussama" cannot delete resource "deployments" in API group "apps" in the namespace "shop"
+== kube-system (deny)
+Error from server (Forbidden): pods is forbidden: User "oussama" cannot list resource "pods" in API group "" in the namespace "kube-system"
+== nodes (deny)
+Error from server (Forbidden): nodes is forbidden: User "oussama" cannot list resource "nodes" in API group "" at the cluster scope

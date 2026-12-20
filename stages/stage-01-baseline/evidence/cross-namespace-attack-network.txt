@@ -1,0 +1,4 @@
+Connection to redis-cart.shop (10.103.84.137) 6379 port [tcp/redis] succeeded!
+Connection to paymentservice.shop (10.110.159.134) 50051 port [tcp/*] succeeded!
+Connection to redis-cart.shop (10.103.84.137) 6379 port [tcp/redis] succeeded!
+Connection to paymentservice.shop (10.110.159.134) 50051 port [tcp/*] succeeded!

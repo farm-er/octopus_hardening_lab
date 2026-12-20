@@ -1,0 +1,40 @@
+Connection to cartservice (10.100.129.203) 7070 port [tcp/*] succeeded!
+Connection to paymentservice (10.110.159.134) 50051 port [tcp/*] succeeded!
+*10
+$36
+12d79ea9-f5ac-4bb3-96cd-00fbc052e6f3
+$36
+6c26078b-c262-4dcb-a113-a0dad61f1be2
+$36
+47eebec3-a269-4f0e-9ea3-08d9bee8da9d
+$36
+20320f41-05d7-4dad-a117-3c7a12cbc92b
+$36
+a3bece78-ade5-40fc-8e38-4117243f4ef7
+$36
+b0ef185a-44a3-442b-82a1-05e38841b47e
+$36
+68250c18-c573-4994-9c88-d3fbdd89c4ab
+$36
+74e9c55f-1fd8-43aa-b9ae-19f71d671538
+$36
+8af4e841-985f-47a1-9af0-c2ee69a2fb24
+$36
+ccefc8d8-e362-4cd1-af91-5cf6a7b6b622
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+{
+  "major": "1",
+  "minor": "36",
+  "emulationMajor": "1",
+  "emulationMinor": "36",
+  "minCompatibilityMajor": "1",
+  "minCompatibilityMinor": "35",
+  "gitVersion": "v1.36.8",
+  "gitCommit": "1abd67dc4ffb0df7ceec088d2235ed34f0e2f398",
+  "gitTreeState": "clean",
+  "buildDate": "2026-12-08T22:09:28Z",
+  "goVersion": "go1.26.11",
+  "compiler": "gc",
+  "platform": "linux/amd64"
+}pod "attacker" deleted from shop namespace

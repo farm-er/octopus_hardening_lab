@@ -1,0 +1,15 @@
+NAME                          POD-SELECTOR                AGE
+allow-adservice               app=adservice               19s
+allow-cartservice             app=cartservice             19s
+allow-checkoutservice         app=checkoutservice         19s
+allow-currencyservice         app=currencyservice         19s
+allow-dns                     <none>                      19s
+allow-egress-in-namespace     <none>                      19s
+allow-emailservice            app=emailservice            19s
+allow-frontend                app=frontend                19s
+allow-paymentservice          app=paymentservice          19s
+allow-productcatalogservice   app=productcatalogservice   19s
+allow-recommendationservice   app=recommendationservice   19s
+allow-redis-cart              app=redis-cart              19s
+allow-shippingservice         app=shippingservice         19s
+default-deny                  <none>                      19s

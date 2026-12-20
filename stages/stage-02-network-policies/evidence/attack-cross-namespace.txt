@@ -1,0 +1,6 @@
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+nc: connect to redis-cart.shop (10.103.84.137) port 6379 (tcp) timed out: Operation in progress
+nc: connect to paymentservice.shop (10.110.159.134) port 50051 (tcp) timed out: Operation in progress
+pod "intruder" deleted from intruder namespace
+pod intruder/intruder terminated (Error)

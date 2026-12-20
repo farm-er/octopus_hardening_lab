@@ -1,0 +1,14 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../stage-03-workload-hardening
+  - default-sa.yaml
+  - rbac.yaml
+patches:
+  # No pod in shop calls the API, so no service account mounts a token (F-004)
+  - target: { kind: ServiceAccount }
+    patch: |-
+      apiVersion: v1
+      kind: ServiceAccount
+      metadata: { name: any }
+      automountServiceAccountToken: false
